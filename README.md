@@ -13,6 +13,9 @@
 - Younes AOURAGH
 - Inès EKWESSA NGWA
 
+## Licence
+Ce projet est distribué sous licence **MIT**.
+
 ---
 
 ## Présentation
